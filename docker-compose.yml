@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  excelr-website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: excelr-website:latest
+    container_name: excelr-website
+    ports:
+      - "3000:80"
+    restart: unless-stopped

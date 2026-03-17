@@ -1,0 +1,1075 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExcelR – Raising Excellence | AI & Data Science Courses</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <span class="logo-icon">e<sup>x</sup></span>
+          <div class="logo-text">
+            <span class="logo-main">EXCELR</span>
+            <span class="logo-tag">Raising Excellence</span>
+          </div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li class="dropdown">
+            <a href="#courses">Courses <span class="arrow">▾</span></a>
+            <div class="dropdown-menu">
+              <a href="#courses">Artificial Intelligence</a>
+              <a href="#courses">Data Science</a>
+              <a href="#courses">Machine Learning</a>
+              <a href="#courses">Deep Learning</a>
+              <a href="#courses">NLP</a>
+              <a href="#courses">Business Analytics</a>
+              <a href="#courses">Cloud Computing</a>
+              <a href="#courses">Cyber Security</a>
+            </div>
+          </li>
+          <li><a href="#syllabus">Syllabus</a></li>
+          <li><a href="#why-excelr">Why ExcelR</a></li>
+          <li><a href="#live">Live Virtual</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="#contact" class="btn-nav">Enroll Now</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-content">
+        <div class="hero-badge">🏆 In Association with IITM Pravartak</div>
+        <h1 class="hero-title">
+          <span class="hero-title-main">Artificial</span>
+          <span class="hero-title-accent">Intelligence</span>
+          <span class="hero-title-main">Course Training</span>
+          <span class="hero-title-location">in Bangalore</span>
+        </h1>
+        <p class="hero-subtitle">
+          India's leading AI course — tailor-made with industry-relevant
+          curriculum, expert faculty, hands-on projects & IIT Madras Pravartak
+          Certification.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num" data-target="7250">0</span>
+            <span class="stat-label">Students Enrolled</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">6</span>
+            <span class="stat-label">Months Duration</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="130">0</span>
+            <span class="stat-label">+ Hours Training</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num" data-target="98">0</span>
+            <span class="stat-label">% Placement Rate</span>
+          </div>
+        </div>
+        <div class="hero-actions">
+          <a href="#courses" class="btn-primary">Explore Courses</a>
+          <a href="#live" class="btn-secondary">Watch Demo ▶</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <div class="floating-card card-1">
+            <div class="card-icon">🤖</div>
+            <div>AI & Machine Learning</div>
+          </div>
+          <div class="floating-card card-2">
+            <div class="card-icon">📊</div>
+            <div>Data Science</div>
+          </div>
+          <div class="floating-card card-3">
+            <div class="card-icon">🧠</div>
+            <div>Deep Learning</div>
+          </div>
+          <div class="floating-card card-4">
+            <div class="card-icon">💬</div>
+            <div>NLP & ChatGPT</div>
+          </div>
+          <div class="hero-globe">
+            <div class="globe-ring ring-1"></div>
+            <div class="globe-ring ring-2"></div>
+            <div class="globe-ring ring-3"></div>
+            <div class="globe-core">AI</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll to explore</span>
+        <div class="scroll-dot"></div>
+      </div>
+    </section>
+
+    <!-- ========== COURSES ========== -->
+    <section class="courses" id="courses">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">What We Offer</span>
+          <h2 class="section-title">
+            Our Popular <span class="accent">Courses</span>
+          </h2>
+          <p class="section-desc">
+            Industry-aligned programs designed by top experts to give you a
+            competitive edge in the tech industry.
+          </p>
+        </div>
+        <div class="course-filter">
+          <button class="filter-btn active" data-filter="all">
+            All Courses
+          </button>
+          <button class="filter-btn" data-filter="ai">AI & ML</button>
+          <button class="filter-btn" data-filter="data">Data</button>
+          <button class="filter-btn" data-filter="cloud">Cloud</button>
+          <button class="filter-btn" data-filter="management">
+            Management
+          </button>
+        </div>
+        <div class="courses-grid" id="coursesGrid">
+          <!-- AI & ML -->
+          <div class="course-card" data-category="ai">
+            <div class="course-badge bestseller">Best Seller</div>
+            <div class="course-icon-wrap ai-color">🤖</div>
+            <h3>Artificial Intelligence (AI) Course</h3>
+            <p>
+              Master AI with ChatGPT, DALL·E 2, TensorFlow, PyTorch, OpenCV and
+              more.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 6 Months</span>
+              <span>👥 7,250 Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(1000 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <div class="course-card" data-category="ai">
+            <div class="course-icon-wrap ml-color">⚙️</div>
+            <h3>Machine Learning Course</h3>
+            <p>
+              Supervised, unsupervised, ensemble methods, feature engineering
+              and model deployment.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 5 Months</span>
+              <span>👥 10,210+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(1000 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <div class="course-card" data-category="ai">
+            <div class="course-icon-wrap dl-color">🧠</div>
+            <h3>Deep Learning Course</h3>
+            <p>
+              CNNs, RNNs, GANs, Transformers, BERT, GPT with real-world
+              applications.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 4 Months</span>
+              <span>👥 5,800+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(850 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <!-- Data -->
+          <div class="course-card" data-category="data">
+            <div class="course-badge new">New</div>
+            <div class="course-icon-wrap ds-color">📊</div>
+            <h3>Data Science Course</h3>
+            <p>
+              End-to-end data science with Python, R, SQL, Tableau and advanced
+              analytics.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 6 Months</span>
+              <span>👥 10,215 Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(1000 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <div class="course-card" data-category="data">
+            <div class="course-icon-wrap da-color">📈</div>
+            <h3>Data Analytics Course</h3>
+            <p>
+              Business analytics, Power BI, Tableau, Excel and statistical
+              analysis techniques.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 4 Months</span>
+              <span>👥 8,000+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(920 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <div class="course-card" data-category="data">
+            <div class="course-icon-wrap nlp-color">💬</div>
+            <h3>NLP & ChatGPT Course</h3>
+            <p>
+              Natural Language Processing, Prompt Engineering, LLMs and
+              Generative AI tools.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 3 Months</span>
+              <span>👥 3,200+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★★ <span>(600 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <!-- Cloud -->
+          <div class="course-card" data-category="cloud">
+            <div class="course-icon-wrap cloud-color">☁️</div>
+            <h3>AWS Cloud Computing</h3>
+            <p>
+              EC2, S3, Lambda, RDS, CloudFormation — become an AWS certified
+              professional.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 3 Months</span>
+              <span>👥 4,500+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(780 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <div class="course-card" data-category="cloud">
+            <div class="course-icon-wrap azure-color">🔷</div>
+            <h3>Microsoft Azure Course</h3>
+            <p>
+              Azure services, DevOps, AKS, CI/CD pipelines and cloud
+              architecture.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 3 Months</span>
+              <span>👥 3,100+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★☆ <span>(650 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+          <!-- Management -->
+          <div class="course-card" data-category="management">
+            <div class="course-icon-wrap pmp-color">📋</div>
+            <h3>PMP® Certification</h3>
+            <p>
+              Project Management Professional — prepare for the globally
+              recognised PMP exam.
+            </p>
+            <div class="course-meta">
+              <span>⏱ 2 Months</span>
+              <span>👥 6,800+ Learners</span>
+            </div>
+            <div class="course-rating">★★★★★ <span>(990 reviews)</span></div>
+            <a href="#syllabus" class="course-cta">View Syllabus →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SYLLABUS ========== -->
+    <section class="syllabus" id="syllabus">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">Course Structure</span>
+          <h2 class="section-title">
+            AI Course <span class="accent">Syllabus</span>
+          </h2>
+          <p class="section-desc">
+            130+ hours of meticulously designed curriculum covering every aspect
+            of Artificial Intelligence.
+          </p>
+        </div>
+        <div class="syllabus-layout">
+          <div class="syllabus-left">
+            <div class="modules-list" id="modulesList">
+              <div class="module-item active" data-module="1">
+                <div class="module-num">01</div>
+                <div class="module-info">
+                  <h4>Introduction to ML & AI</h4>
+                  <span>Basic concepts, Applications</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="2">
+                <div class="module-num">02</div>
+                <div class="module-info">
+                  <h4>Programming with Python</h4>
+                  <span>Python fundamentals, Libraries</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="3">
+                <div class="module-num">03</div>
+                <div class="module-info">
+                  <h4>Math Foundation</h4>
+                  <span>Statistics, Linear Algebra, Calculus</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="4">
+                <div class="module-num">04</div>
+                <div class="module-info">
+                  <h4>Machine Learning & Ensemble</h4>
+                  <span>Regression, Classification, Boosting</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="5">
+                <div class="module-num">05</div>
+                <div class="module-info">
+                  <h4>Neural Networks & Deep Learning</h4>
+                  <span>CNNs, RNNs, Transformers</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="6">
+                <div class="module-num">06</div>
+                <div class="module-info">
+                  <h4>Computer Vision</h4>
+                  <span>OpenCV, YOLO, Object Detection</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="7">
+                <div class="module-num">07</div>
+                <div class="module-info">
+                  <h4>NLP & Generative AI</h4>
+                  <span>BERT, GPT, LangChain, ChatGPT</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+              <div class="module-item" data-module="8">
+                <div class="module-num">08</div>
+                <div class="module-info">
+                  <h4>Value Add: MLOps & GenAI</h4>
+                  <span>Deployment, Prompt Engineering</span>
+                </div>
+                <div class="module-arrow">→</div>
+              </div>
+            </div>
+          </div>
+          <div class="syllabus-right">
+            <div class="module-detail" id="moduleDetail">
+              <div class="module-detail-content active" data-content="1">
+                <h3>Module 1: Introduction to Machine Learning & AI</h3>
+                <p>
+                  Lay a strong foundation in the concepts that power modern
+                  artificial intelligence systems.
+                </p>
+                <ul class="topic-list">
+                  <li>
+                    ML and AI Introduction — history, types, real-world examples
+                  </li>
+                  <li>Applications of ML and AI across industries</li>
+                  <li>Supervised vs Unsupervised vs Reinforcement Learning</li>
+                  <li>AI Tools Overview: ChatGPT, DALL·E 2, Midjourney</li>
+                  <li>Setting up Python environment and Jupyter Notebooks</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Beginner Friendly</span><span>Theory + Practical</span
+                  ><span>10 Hours</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="2">
+                <h3>Module 2: Programming with Python</h3>
+                <p>
+                  Get hands-on with Python — the most powerful language for AI
+                  and Data Science.
+                </p>
+                <ul class="topic-list">
+                  <li>Python syntax, data types, control flow</li>
+                  <li>Functions, OOP, file handling</li>
+                  <li>NumPy arrays and vectorized operations</li>
+                  <li>Pandas DataFrames for data manipulation</li>
+                  <li>Matplotlib & Seaborn for visualisation</li>
+                  <li>Scikit-learn library introduction</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Hands-on Labs</span><span>15 Hours</span
+                  ><span>Projects Included</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="3">
+                <h3>Module 3: Math Foundation</h3>
+                <p>
+                  Build mathematical intuition essential for understanding AI
+                  algorithms.
+                </p>
+                <ul class="topic-list">
+                  <li>Descriptive & Inferential Statistics</li>
+                  <li>Probability Theory & Distributions</li>
+                  <li>Linear Algebra: Vectors, Matrices, Eigenvalues</li>
+                  <li>Calculus: Derivatives, Gradients, Chain Rule</li>
+                  <li>Hypothesis Testing & p-values</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Theory Focus</span><span>12 Hours</span
+                  ><span>Practice Sets</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="4">
+                <h3>Module 4: Machine Learning & Ensemble Methods</h3>
+                <p>
+                  Master core ML algorithms and powerful ensemble techniques.
+                </p>
+                <ul class="topic-list">
+                  <li>Linear & Logistic Regression</li>
+                  <li>Decision Trees, Random Forest</li>
+                  <li>Gradient Boosting (XGBoost, LightGBM)</li>
+                  <li>SVM, KNN, Naive Bayes</li>
+                  <li>Clustering: K-Means, DBSCAN, Hierarchical</li>
+                  <li>Dimensionality Reduction: PCA, t-SNE</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Core ML</span><span>20 Hours</span
+                  ><span>Industry Projects</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="5">
+                <h3>Module 5: Neural Networks & Deep Learning</h3>
+                <p>
+                  Dive deep into the architectures powering today's AI
+                  breakthroughs.
+                </p>
+                <ul class="topic-list">
+                  <li>Perceptron, Activation Functions, Backpropagation</li>
+                  <li>CNNs for Image Classification</li>
+                  <li>RNNs, LSTMs, GRUs for Sequences</li>
+                  <li>Attention Mechanism & Transformers</li>
+                  <li>Transfer Learning with ResNet, VGG, BERT</li>
+                  <li>TensorFlow & Keras / PyTorch</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Advanced</span><span>25 Hours</span
+                  ><span>GPU Labs</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="6">
+                <h3>Module 6: Computer Vision</h3>
+                <p>Build systems that see and understand the visual world.</p>
+                <ul class="topic-list">
+                  <li>Image Processing with OpenCV</li>
+                  <li>Object Detection: YOLO, Faster R-CNN</li>
+                  <li>Image Segmentation: U-Net, Mask R-CNN</li>
+                  <li>GAN for Synthetic Image Generation</li>
+                  <li>Face Recognition & Captioning</li>
+                  <li>Video Analysis & Optical Flow</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Computer Vision</span><span>18 Hours</span
+                  ><span>Real Projects</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="7">
+                <h3>Module 7: NLP & Generative AI</h3>
+                <p>
+                  Build intelligent language systems and harness the power of
+                  LLMs.
+                </p>
+                <ul class="topic-list">
+                  <li>Text Preprocessing, Tokenization, Embeddings</li>
+                  <li>Sentiment Analysis, Text Classification</li>
+                  <li>Named Entity Recognition, Machine Translation</li>
+                  <li>BERT, GPT-4, LLaMA fine-tuning</li>
+                  <li>LangChain, RAG pipelines</li>
+                  <li>ChatGPT API & Prompt Engineering</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Generative AI</span><span>20 Hours</span
+                  ><span>LLM Projects</span>
+                </div>
+              </div>
+              <div class="module-detail-content" data-content="8">
+                <h3>Value Add: MLOps, GenAI & Prompt Engineering</h3>
+                <p>
+                  Be job-ready with deployment skills and cutting-edge GenAI
+                  tools.
+                </p>
+                <ul class="topic-list">
+                  <li>Model Deployment with Flask, FastAPI, Docker</li>
+                  <li>MLflow, DVC for experiment tracking</li>
+                  <li>Prompt Engineering for ChatGPT & Claude</li>
+                  <li>Generative AI: DALL·E, Midjourney, Stable Diffusion</li>
+                  <li>MLOps concepts: CI/CD for ML pipelines</li>
+                </ul>
+                <div class="module-tags">
+                  <span>Job Ready</span><span>15 Hours</span
+                  ><span>Deployment Focus</span>
+                </div>
+              </div>
+            </div>
+            <div class="projects-section">
+              <h4>Projects & Case Studies</h4>
+              <div class="projects-grid">
+                <div class="project-chip">💬 Sentiment Analysis</div>
+                <div class="project-chip">🖼️ Synthetic Image Gen</div>
+                <div class="project-chip">🌐 Machine Translation</div>
+                <div class="project-chip">👁️ CNN Image Classification</div>
+                <div class="project-chip">📸 Image Captioning</div>
+                <div class="project-chip">🎬 Video Recommendation</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WHY EXCELR ========== -->
+    <section class="why-excelr" id="why-excelr">
+      <div class="section-container">
+        <div class="section-header light">
+          <span class="section-label">Our Advantages</span>
+          <h2 class="section-title">
+            Why Choose <span class="accent">ExcelR?</span>
+          </h2>
+          <p class="section-desc">
+            We don't just teach — we transform careers. Here's what sets us
+            apart.
+          </p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-icon">📚</div>
+            <h3>Tailored Course Curriculum</h3>
+            <p>
+              ExcelR's curriculum is meticulously crafted by top-notch experts
+              considered to be the best in the industry, tailored to trending
+              needs.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🎥</div>
+            <h3>Access to E-learning</h3>
+            <p>
+              Recorded sessions of instructor-led live classes — revise concepts
+              and catch missed sessions on ExcelR's state-of-the-art platform.
+            </p>
+          </div>
+          <div class="why-card why-card-featured">
+            <div class="why-icon">🌐</div>
+            <h3>Blended Training Model</h3>
+            <p>
+              A blend of classroom, instructor-led online, and E-learning which
+              ensures a comprehensive learning experience for every learner.
+            </p>
+            <div class="why-glow"></div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🛠️</div>
+            <h3>Post-Training Support</h3>
+            <p>
+              Extensive support after training completion through WhatsApp,
+              Forums, and Social Media. Reach trainers for assistance anytime.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🤝</div>
+            <h3>Peer Support Network</h3>
+            <p>
+              Past ExcelR participants guide current ones — sharing experiences
+              and providing real guidance throughout the training journey.
+            </p>
+          </div>
+          <div class="why-card">
+            <div class="why-icon">🏅</div>
+            <h3>IITM Pravartak Certification</h3>
+            <p>
+              Earn a prestigious certificate from IIT Madras Pravartak — a
+              technology innovation hub recognised across the industry.
+            </p>
+          </div>
+        </div>
+        <!-- Accolades -->
+        <div class="accolades">
+          <h3 class="accolades-title">Our Accolades</h3>
+          <div class="accolades-track-wrap">
+            <div class="accolades-track" id="accoladesTrack">
+              <div class="accolade-item">
+                🏆 CIO Review — 20 Most Promising Data Analytics Solution
+                Providers 2018
+              </div>
+              <div class="accolade-item">
+                🏆 Silicon India — 20 Most Promising PMP Training Institutes
+                2018
+              </div>
+              <div class="accolade-item">
+                🏆 Deloitte Technology Fast 50 — India 2018
+              </div>
+              <div class="accolade-item">⭐ ECIT ISO 9001-2000 Certified</div>
+              <div class="accolade-item">
+                🥇 PMI Project Management Theme Paper Winner 2017
+              </div>
+              <div class="accolade-item">
+                🏆 CIO Review — 20 Most Promising Data Analytics Solution
+                Providers 2018
+              </div>
+              <div class="accolade-item">
+                🏆 Silicon India — 20 Most Promising PMP Training Institutes
+                2018
+              </div>
+              <div class="accolade-item">
+                🏆 Deloitte Technology Fast 50 — India 2018
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Learning Path -->
+        <div class="learning-path">
+          <h3>Your Learning Path</h3>
+          <div class="path-steps">
+            <div class="path-step">
+              <div class="path-icon">🎓</div>
+              <div class="path-label">Get Trained</div>
+            </div>
+            <div class="path-arrow">→</div>
+            <div class="path-step">
+              <div class="path-icon">📝</div>
+              <div class="path-label">Submit Projects</div>
+            </div>
+            <div class="path-arrow">→</div>
+            <div class="path-step">
+              <div class="path-icon">💼</div>
+              <div class="path-label">Real Life Work</div>
+            </div>
+            <div class="path-arrow">→</div>
+            <div class="path-step">
+              <div class="path-icon">⚡</div>
+              <div class="path-label">Bootcamps</div>
+            </div>
+            <div class="path-arrow">→</div>
+            <div class="path-step active-step">
+              <div class="path-icon">🚀</div>
+              <div class="path-label">Job Readiness</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== LIVE VIRTUAL ========== -->
+    <section class="live-virtual" id="live">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-label">Online Learning</span>
+          <h2 class="section-title">
+            Live Virtual <span class="accent">Training</span>
+          </h2>
+          <p class="section-desc">
+            Experience world-class instruction from anywhere in the world with
+            our immersive live virtual sessions.
+          </p>
+        </div>
+        <div class="live-layout">
+          <div class="live-features">
+            <div class="live-feature-item">
+              <div class="live-feature-icon">📡</div>
+              <div>
+                <h4>Live Instructor-Led Sessions</h4>
+                <p>
+                  Real-time interactive classes with industry experts. Ask
+                  questions, get answers instantly.
+                </p>
+              </div>
+            </div>
+            <div class="live-feature-item">
+              <div class="live-feature-icon">🔁</div>
+              <div>
+                <h4>Session Recordings Access</h4>
+                <p>
+                  Never miss a class — all sessions are recorded and accessible
+                  on the LMS 24/7.
+                </p>
+              </div>
+            </div>
+            <div class="live-feature-item">
+              <div class="live-feature-icon">🏛️</div>
+              <div>
+                <h4>IITM Campus Immersion</h4>
+                <p>
+                  Optional 2-day campus immersion at IIT Madras — experience
+                  premium facilities.
+                </p>
+              </div>
+            </div>
+            <div class="live-feature-item">
+              <div class="live-feature-icon">🌍</div>
+              <div>
+                <h4>Global Cohort Community</h4>
+                <p>
+                  Connect with learners across India and globally for networking
+                  and peer learning.
+                </p>
+              </div>
+            </div>
+            <div class="live-feature-item">
+              <div class="live-feature-icon">🎯</div>
+              <div>
+                <h4>Doubt Resolution Sessions</h4>
+                <p>
+                  Dedicated doubt-clearing sessions every week to ensure zero
+                  concept gaps.
+                </p>
+              </div>
+            </div>
+            <div class="live-feature-item">
+              <div class="live-feature-icon">📜</div>
+              <div>
+                <h4>15+ IIT Madras Live Hours</h4>
+                <p>
+                  15+ hours of interactive live-virtual sessions conducted by
+                  IIT Madras professors.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="live-demo-card">
+            <div class="demo-screen">
+              <div class="demo-header">
+                <span class="demo-dot red"></span>
+                <span class="demo-dot yellow"></span>
+                <span class="demo-dot green"></span>
+                <span class="demo-title"
+                  >ExcelR Live Session — AI & Deep Learning</span
+                >
+              </div>
+              <div class="demo-content">
+                <div class="demo-video-placeholder">
+                  <div class="play-button" id="playBtn">▶</div>
+                  <div class="demo-label">Live: Neural Networks in Action</div>
+                </div>
+                <div class="demo-participants">
+                  <div class="participant-bar">
+                    <span>👤 Instructor: Dr. Rajesh Kumar, IIT Madras</span>
+                  </div>
+                  <div class="participant-bar">
+                    <span>🎓 324 Students Live Now</span>
+                    <span class="live-badge">LIVE</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="demo-info">
+              <p>Next Batch Starting</p>
+              <div class="countdown" id="countdown">
+                <div class="cd-block">
+                  <span id="cd-days">00</span><label>Days</label>
+                </div>
+                <div class="cd-sep">:</div>
+                <div class="cd-block">
+                  <span id="cd-hours">00</span><label>Hours</label>
+                </div>
+                <div class="cd-sep">:</div>
+                <div class="cd-block">
+                  <span id="cd-mins">00</span><label>Mins</label>
+                </div>
+                <div class="cd-sep">:</div>
+                <div class="cd-block">
+                  <span id="cd-secs">00</span><label>Secs</label>
+                </div>
+              </div>
+              <a href="#contact" class="btn-primary full-width"
+                >Reserve Your Seat</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS ========== -->
+    <section class="testimonials" id="testimonials">
+      <div class="section-container">
+        <div class="section-header light">
+          <span class="section-label">Student Stories</span>
+          <h2 class="section-title">
+            What Our <span class="accent">Students</span> Say
+          </h2>
+        </div>
+        <div class="testimonials-slider" id="testimonialsSlider">
+          <div class="testimonial-card active">
+            <div class="testi-quote">"</div>
+            <p>
+              ExcelR's AI course completely transformed my career. The hands-on
+              projects and IITM certification gave me the confidence to crack
+              interviews at top MNCs. Got placed at Amazon as an ML Engineer!
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">PR</div>
+              <div>
+                <strong>Priya Rajan</strong>
+                <span>ML Engineer @ Amazon</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote">"</div>
+            <p>
+              The faculty quality at ExcelR is exceptional. Complex deep
+              learning concepts were taught in a very practical manner. The peer
+              support community is a bonus that keeps giving even after the
+              course.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">AS</div>
+              <div>
+                <strong>Arjun Sharma</strong>
+                <span>Data Scientist @ Infosys</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testi-quote">"</div>
+            <p>
+              From a non-tech background to a Data Science role in 8 months —
+              ExcelR made this possible. The blended learning model and 24/7
+              doubt support are game-changers for working professionals.
+            </p>
+            <div class="testi-author">
+              <div class="testi-avatar">SM</div>
+              <div>
+                <strong>Sunita Mehta</strong>
+                <span>Data Analyst @ Accenture</span>
+              </div>
+              <div class="testi-stars">★★★★★</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" id="testiPrev">←</button>
+          <div class="testi-dots" id="testiDots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="testi-btn" id="testiNext">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact" id="contact">
+      <div class="section-container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="section-label">Get in Touch</span>
+            <h2>Start Your <span class="accent">AI Journey</span> Today</h2>
+            <p>
+              Talk to our expert counselors and find the perfect course for your
+              career goals.
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="contact-icon">📞</span>
+                <div>
+                  <strong>Toll Free</strong>
+                  <span>18002122121</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">✉️</span>
+                <div>
+                  <strong>Email Us</strong>
+                  <span>info@excelr.com</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                  <strong>Bangalore Office</strong>
+                  <span>Koramangala, Bangalore 560034</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-icon">⏰</span>
+                <div>
+                  <strong>Working Hours</strong>
+                  <span>Mon–Fri 8AM–7PM | Sat–Sun 10AM–5PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="contact-form-wrap">
+            <form class="contact-form" id="contactForm">
+              <h3>Drop a Query</h3>
+              <div class="form-row">
+                <div class="form-group">
+                  <input
+                    type="text"
+                    id="fname"
+                    placeholder="Your Name *"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    type="email"
+                    id="femail"
+                    placeholder="Email Address *"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <input
+                  type="tel"
+                  id="fphone"
+                  placeholder="Mobile Number *"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <select id="fcourse">
+                  <option value="">Looking for? (Select Course)</option>
+                  <option>Artificial Intelligence (AI) Course</option>
+                  <option>Data Science Course</option>
+                  <option>Machine Learning Course</option>
+                  <option>Deep Learning Course</option>
+                  <option>NLP & ChatGPT Course</option>
+                  <option>AWS Cloud Computing</option>
+                  <option>PMP® Certification</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="fmsg"
+                  placeholder="Your message (optional)"
+                  rows="3"
+                ></textarea>
+              </div>
+              <label class="form-check">
+                <input type="checkbox" required /> I agree to the Terms &
+                Conditions and Privacy Policy
+              </label>
+              <button type="submit" class="btn-primary full-width">
+                Submit Query
+              </button>
+              <div class="form-success" id="formSuccess">
+                ✅ Thank you! Our team will contact you within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">e<sup>x</sup></span>
+            <div class="logo-text">
+              <span class="logo-main">EXCELR</span>
+              <span class="logo-tag">Raising Excellence</span>
+            </div>
+          </div>
+          <p>
+            India's most trusted training institute for AI, Data Science,
+            Machine Learning and emerging technologies.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">in</a>
+            <a href="#" aria-label="LinkedIn">li</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Courses</h4>
+          <ul>
+            <li><a href="#courses">Artificial Intelligence</a></li>
+            <li><a href="#courses">Data Science</a></li>
+            <li><a href="#courses">Machine Learning</a></li>
+            <li><a href="#courses">Deep Learning</a></li>
+            <li><a href="#courses">NLP & ChatGPT</a></li>
+            <li><a href="#courses">AWS Cloud</a></li>
+            <li><a href="#courses">PMP Certification</a></li>
+            <li><a href="#courses">Cyber Security</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Free Quizzes</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Course Brochure</a></li>
+            <li><a href="#">Corporate Training</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About ExcelR</a></li>
+            <li><a href="#">Work With Us</a></li>
+            <li><a href="#">Institutions</a></li>
+            <li><a href="#">Our Clients</a></li>
+            <li><a href="#">Accolades</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Cities</h4>
+          <ul>
+            <li><a href="#">Bangalore</a></li>
+            <li><a href="#">Hyderabad</a></li>
+            <li><a href="#">Chennai</a></li>
+            <li><a href="#">Mumbai</a></li>
+            <li><a href="#">Delhi</a></li>
+            <li><a href="#">Pune</a></li>
+            <li><a href="#">Kolkata</a></li>
+            <li><a href="#">Ahmedabad</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p>© 2025 ExcelR Solutions. All rights reserved.</p>
+          <div class="footer-links">
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Sitemap</a>
+          </div>
+          <p class="footer-disclaimer">
+            PMI®, PMP®, PMBOK® are registered marks of PMI. AXELOS® is a
+            registered trademark.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+      ↑
+    </button>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
